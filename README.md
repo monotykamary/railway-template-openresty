@@ -2,7 +2,7 @@
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/openresty?referralCode=ZqgrJ0)
 
-A programmable OpenResty starter for Railway, built on the pinned official `1.31.8.1-0-bookworm-fat` image. It includes a polished landing page, Lua JSON APIs, a health endpoint, structured access logs, security headers, and Railway-aware port handling.
+A programmable OpenResty starter for Railway, built on the pinned official `1.31.9.1-2-bookworm-fat` image. It includes a polished landing page, Lua JSON APIs, a health endpoint, structured access logs, security headers, and Railway-aware port handling.
 
 ## Included endpoints
 

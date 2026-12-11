@@ -1,4 +1,4 @@
-FROM openresty/openresty:1.31.8.1-0-bookworm-fat@sha256:42a8ac49fafd9c0aa2e64a14f628c784f75f84dda5bffdadc2b3e45563c5e83b
+FROM docker.io/openresty/openresty:1.31.9.1-2-bookworm-fat@sha256:f77827c945031dd652cf02bb69ba478f7a3c71a6c12e71db7c6df6e943134c23
 
 COPY openresty.conf.template /etc/nginx/templates/default.conf.template
 COPY environment.main /etc/nginx/conf.d/environment.main
